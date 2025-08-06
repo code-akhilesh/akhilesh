@@ -1,0 +1,114 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 25px;
+  background-color: #121212;
+  color: white;
+  position: relative;
+  z-index: 10;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #8cf50c;
+}
+
+.logo-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: rgb(213, 235, 12);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+  gap: 20px;
+}
+
+.links {
+  display: flex;
+  gap: 20px;
+  position: relative;
+}
+
+.nav-link {
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 6px 0;
+  position: relative;
+  transition: color 0.3s;
+}
+
+.nav-link.active {
+  color: #d5eb0c;
+}
+
+.moving-underline {
+  position: absolute;
+  bottom: 0;
+  height: 3px;
+  background-color: #d5eb0c;
+  transition: all 0.3s;
+  border-radius: 2px;
+}
+
+.menu-toggle {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.links.open {
+  flex-direction: column;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background: #1e1e1e;
+  padding: 15px;
+  border-radius: 10px;
+  z-index: 20;
+}
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 5;
+}
+
+@media (max-width: 768px) {
+  .links {
+    display: none;
+  }
+  .links.open {
+    display: flex;
+  }
+}

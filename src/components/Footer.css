@@ -1,0 +1,38 @@
+.footer {
+  background: linear-gradient(to bottom, #000000, #1a1a1a);
+  color: rgba(255, 255, 150, 0.85);
+  text-align: center;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  border-top: 2px solid #ffd700;
+  box-shadow: 0 -5px 20px rgba(255, 215, 0, 0.2);
+}
+
+.footer-logo {
+  margin-bottom: 16px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 14px;
+  color: #fff89a;
+}
+
+.socials {
+  margin-top: 16px;
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  font-size: 24px;
+}
+
+.socials a {
+  color: #ffec80;
+  transition: transform 0.3s ease, color 0.3s ease;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  color: #fff;
+  transform: translateY(-4px) scale(1.1);
+}
